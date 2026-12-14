@@ -2,7 +2,7 @@
 
 A regex and cron playground that explains patterns and schedules in plain English.
 
-**Live demo:** add your link here after deploying
+**[Live demo:](https://cronix.rasalingamprathaparavinth.workers.dev)** add your link here after deploying
 
 ![Cronix screenshot](docs/screenshot.png)
 
